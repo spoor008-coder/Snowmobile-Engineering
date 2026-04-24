@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Build</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Build Your Own Snowmobile</h1>
+    <nav>
+        <a href="index.html">Home</a>
+    </nav>
+</header>
+
+<section class="content">
+
+<label>Engine:</label>
+<select id="engine">
+    <option value="5000">600cc</option>
+    <option value="7000">850cc</option>
+    <option value="9000">850cc Turbo</option>
+</select>
+
+<br><br>
+
+<label>Suspension</label>
+<select id="suspension">
+    <option value="2000">Standard</option>
+    <option value="3500">Performance</option>
+</select>
+
+<br><br>
+
+<label>Type:</label>
+<select id="type">
+    <option value="3000">Trail</option>
+    <option value="3500">Crossover</option>
+    <option Value="4000">Mountain</option>
+    <option Value="4500">Utility</option>
+</select>
+
+<br><br>
+
+<label>Color:</label>
+<select id="color" onchange="changeColor()">
+    <option value="black">Black</option>
+    <option value="red">Red</option>
+    <option value="yellow">Yellow</option>
+</select>
+
+<br><br>
+
+<img id="sledImage" src="Cartoon.jpg" width="400" alt="snowmobile">
+
+<br><br>
+
+<button onclick="calculate()">Calculate Price</button>
+
+<h2 id="total">$0</h2>
+
+<p id="summary"></p>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
